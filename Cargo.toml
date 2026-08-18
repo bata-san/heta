@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/desktop",
+    "crates/heta-core",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+gpui = "0.2.2"
+heta-core = { path = "crates/heta-core" }
